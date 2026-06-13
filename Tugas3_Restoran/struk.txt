@@ -1,0 +1,12 @@
+=== STRUK BELANJA ===
+bakmi bpk jumbo Rp 70.000,00
+bakmi bpk merah jumbo Rp 90.000,00
+nasi putih      Rp 10.000,00
+es jeruk        Rp 15.000,00
+es teh manis    Rp 15.000,00
+air mineral     Rp 10.000,00
+Diskon: PROMO_DUARATUS (-10%)
+---------------------
+Subtotal:     Rp210.000,00
+Potongan:    -Rp 21.000,00
+TOTAL:        Rp189.000,00

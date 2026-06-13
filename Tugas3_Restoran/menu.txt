@@ -1,0 +1,11 @@
+MAKANAN;bakmi bpk;50000.0;mie
+MAKANAN;bakmi bpk jumbo;70000.0;mie
+MAKANAN;bakmi bpk merah;60000.0;mie
+MAKANAN;bakmi bpk merah jumbo;90000.0;mie
+MAKANAN;nasi putih;10000.0;nasi
+MINUMAN;es jeruk;15000.0;dingin
+MINUMAN;es teh manis;15000.0;dingin
+MINUMAN;air mineral;10000.0;normal
+DISKON;PROMO_SERATUS;5.0
+DISKON;PROMO_DUARATUS;10.0
+DISKON;PROMO_TIGARATUS;15.0
